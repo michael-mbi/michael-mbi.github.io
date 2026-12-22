@@ -1,0 +1,5 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tesla Callback</title>
+<style>body{font-family:sans-serif;text-align:center;padding:2em}#c{font-size:1.6em;word-break:break-all;margin:1em 0}button{font-size:1.4em;padding:.5em 1.5em}</style></head>
+<body><h1>Code</h1><div id="c"></div><button id="b">Kopieren</button>
+<script>var p=new URLSearchParams(location.search);var v=p.get('code')||('Fehler: '+(p.get('error')||'kein Code'));document.getElementById('c').textContent=v;
+document.getElementById('b').onclick=function(){navigator.clipboard.writeText(v);this.textContent='Kopiert';};</script></body></html>
